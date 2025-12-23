@@ -1,0 +1,30 @@
+# Xcode
+#
+build/
+DerivedData/
+*.swp
+*.playground
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+TargetScripts/
+*.moved-aside
+DerivedData
+.metadata
+*.xcworkspace
+!default.xcworkspace
+xcuserdata
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+#
+.DS_Store
+*.icloud
+
+# Swift Package Manager
+#
+.build/
+.swiftpm
